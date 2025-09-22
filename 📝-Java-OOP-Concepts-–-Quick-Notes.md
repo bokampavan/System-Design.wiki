@@ -101,3 +101,64 @@ p.pay(100);  // Could switch to PayPalPayment without changing client code
 - Interface = shared behavior contract
 - Together → flexible, safe, clean, maintainable design`;
 
+
+## 🔑 Core Questions to Ask Yourself
+
+What problem does abstraction solve?
+→ Why do we even need to hide implementation details in the first place?
+
+How is abstraction different from encapsulation?
+→ Both "hide things," but what exactly is hidden in each case?
+
+What are the tools Java gives me to achieve abstraction?
+
+Abstract classes
+
+Interfaces
+
+When should I use an abstract class vs an interface?
+
+Multiple inheritance limitations?
+
+Default methods in interfaces (Java 8+)?
+
+State vs. behavior?
+
+How does abstraction improve flexibility and maintainability of code?
+→ If I change the implementation, how does abstraction protect client code?
+
+How much abstraction is too much?
+→ Can I make my design too abstract to the point where it’s confusing?
+
+### 🛠 Practical Java-Specific Questions
+
+Can I create an object of an abstract class? Why not?
+
+Can an abstract class have a constructor? (Yes, but why?)
+
+Can abstract classes have fields and non-abstract methods?
+
+Can an interface have fields? If yes, what kind of fields?
+
+What happens if a class doesn’t implement all abstract methods of an interface?
+
+Can an abstract class implement an interface without defining its methods?
+
+How does abstraction play a role in polymorphism?
+→ e.g., using an interface reference but plugging in different concrete classes.
+
+In real-world projects, where do we use abstraction the most?
+→ Examples: DAO layer, API design, service contracts, etc.
+
+### ⚡ Deeper Thinking Questions
+
+How does abstraction support SOLID principles (esp. Dependency Inversion)?
+
+How does abstraction help in testability (e.g., mocking interfaces)?
+
+What happens at runtime when you call a method via an interface reference?
+
+Can abstraction lead to performance overhead (like indirection)?
+
+How does abstraction relate to design patterns (e.g., Strategy, Factory, Adapter)?
+
